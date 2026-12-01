@@ -2,7 +2,30 @@
 <html>
 <body>
 <head>
-  <video width="100vw" height="100vh" object-fit: cover autoplay loop>
+  <style>
+  {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .video-fondo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -1;
+    }
+</style>
+  <video class="video-fondo" width="100vw" height="100vh" object-fit: cover autoplay loop>
   <source src="Elmo.mp4" type="video/mp4">
   Tu navegador no soporta la etiqueta de video.
 </video>
